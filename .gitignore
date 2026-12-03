@@ -1,0 +1,24 @@
+# Media is the deliverable, but it does not belong in git.
+# The repo versions the thinking (briefs, film DNA, shots.json, prompts, QC notes), not the renders.
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.pdf
+*.psd
+*.aep
+*.prproj
+
+# Secrets: engine API keys live in the environment or a local .env, never in the repo.
+.env
+.env.*
+
+__pycache__/
+node_modules/
+.DS_Store
