@@ -1,0 +1,15 @@
+{
+  "project": "<slug>",
+  "created_at": "<created_at>",
+  "language": "<language and accent target from voice-dna.md>",
+  "script_source": "script.txt",
+  "voice_direction_source": "direction.md",
+  "desired_duration_seconds": null,
+  "gender_preference": null,
+  "requested_voice": null,
+  "reference_voiceover": null,
+  "engine_preference": null,
+  "takes": [],
+  "status": "planned",
+  "notes": ""
+}
