@@ -1,0 +1,29 @@
+{
+  "project": "<slug>",
+  "aspect_ratio": "<set per project - see brief.md>",
+  "target_duration_seconds": "<set per project - see brief.md>",
+  "shots": [
+    {
+      "shot_id": "01",
+      "voiceover": "",
+      "duration_target": "",
+      "narrative_function": "",
+      "visual_description": "",
+      "subject": "",
+      "environment": "",
+      "shot_size": "",
+      "composition": "",
+      "camera_position": "",
+      "lens_feeling": "",
+      "camera_movement": "",
+      "lighting": "",
+      "color_notes": "",
+      "performance_notes": "",
+      "realism_risks": "",
+      "negative_constraints": "",
+      "generation_method": "",
+      "preferred_engine": "",
+      "status": "planned"
+    }
+  ]
+}
