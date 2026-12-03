@@ -1,0 +1,15 @@
+{
+  "project": "example-aldermoss-night-shift",
+  "created_at": "2026-12-03",
+  "language": "es, neutral Latin American",
+  "script_source": "script.txt",
+  "voice_direction_source": "direction.md",
+  "desired_duration_seconds": 35,
+  "gender_preference": null,
+  "requested_voice": null,
+  "reference_voiceover": null,
+  "engine_preference": null,
+  "takes": [],
+  "status": "planned",
+  "notes": "Example project for a fictional brand. Direction is written; no voice has been selected and no takes have been generated. Next step: first-run voice discovery, since voices/approved.json is empty."
+}
